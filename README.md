@@ -1,0 +1,2 @@
+# Arduino-Controlled-Fire-Fighting-Robot-with-Obstacles-Avoidance-using-GSM-Module-
+Fire accidents pose a serious threat to human life and property, especially in industrial and hazardous environments. To minimize human involvement in fire-fighting operations, this project  designs and implements of an Arduino-controlled fire fighting robot with obstacle avoidance.GSM is used to send SMS alerts to the fire department.
